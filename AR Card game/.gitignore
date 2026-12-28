@@ -1,0 +1,43 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local project snapshots
+/[Bb]ackups/
+
+# IDE files (Unity regenerates the solution and project files)
+.vs/
+.idea/
+.vscode/
+.gradle/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+
+# Debug symbols
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# Crash reports and packaged output
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db

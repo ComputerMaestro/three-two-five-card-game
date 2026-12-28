@@ -1,0 +1,28 @@
+# Let git detect text files, and store them with LF
+* text=auto
+
+*.cs text diff=csharp
+
+# Unity YAML. "auto" matters: some .asset files are binary
+*.unity      text=auto eol=lf
+*.prefab     text=auto eol=lf
+*.asset      text=auto eol=lf
+*.mat        text=auto eol=lf
+*.meta       text=auto eol=lf
+*.anim       text=auto eol=lf
+*.controller text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.dll binary
+*.ttf binary
+*.otf binary
+
+# Third-party code: leave out of GitHub's language statistics
+"AR Card game/Assets/Mirror/**"          linguist-vendored
+"AR Card game/Assets/TextMesh Pro/**"    linguist-vendored
+"AR Card game/Assets/ScriptTemplates/**" linguist-vendored
